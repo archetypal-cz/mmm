@@ -3,8 +3,7 @@
 Česká textová detektivka z let 1982-1988, která po skoro čtyřiceti letech běží v prohlížeči.
 Původní kód ve Fortranu, přeložený do WebAssembly.
 
-**Hraj na [mmm.archetypal.cz](https://mmm.archetypal.cz)** · esej
-[Dvě písmena do jednoho slova](https://mmm.archetypal.cz/esej.html)
+**Hraj na [mmm.archetypal.cz](https://mmm.archetypal.cz)** · [o hře](https://mmm.archetypal.cz/o-hre.html)
 
 > *English summary below.*
 
@@ -50,7 +49,7 @@ Repozitář je složený tak, aby šlo vrstvy hry číst v historii gitu jednu p
    rozhraní (`wasm/web/`).
 6. **`wasm/en/`** - anglický originál stejnou cestou.
 7. **`wasm/cz/`** - nový český překlad 756 hlášek (zadání, slovníček, validace).
-8. **Esej** `wasm/web/esej.html` - jak se celý zámek vešel do 64 kilobajtů.
+8. **O hře** `wasm/web/o-hre.html` - autoři, licence a kontakt na webu.
 9. **`deploy/`** - statický obraz s nginx a GitHub Actions do GHCR.
 10. **Dokumentace** - tento soubor, [`CREDITS.md`](CREDITS.md), [`TODO.md`](TODO.md).
 
@@ -105,7 +104,7 @@ Co vzniklo pro webové vydání v roce 2026:
 | Co | Licence |
 |---|---|
 | Kód (`native/`, `wasm/` kromě níže uvedeného, `deploy/`, skripty) | [MIT](LICENSE) |
-| Nový český překlad (`wasm/cz/messages.json`, `wasm/cz/new/`, `wasm/cz/glossary.md`) a esej (`wasm/web/esej.html`) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.cs) |
+| Nový český překlad (`wasm/cz/messages.json`, `wasm/cz/new/`, `wasm/cz/glossary.md`) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.cs) |
 | `original_en/garnett-19.2/` | BSD, Copyright © 1999-2000 James Garnett (viz `COPYRIGHT` tamtéž) |
 | `wasm/en/en_runtime.c` | vychází z `STUBS.C` Kena Corneteta, vydaných jako public domain |
 
@@ -131,4 +130,4 @@ deployment). The Microsoft Fortran toolchain and DOS binaries are deliberately l
 The game itself is published non-commercially with full credits while we try to reach
 its authors and their heirs; rights holders who object can write to
 predseda@archetypal.cz and we will take it down. Code written in 2026 is MIT; the new
-Czech translation and the essay are CC BY-SA 4.0. See [`COPYING.md`](COPYING.md).
+Czech translation is CC BY-SA 4.0. See [`COPYING.md`](COPYING.md).

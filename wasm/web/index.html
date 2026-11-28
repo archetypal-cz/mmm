@@ -6,6 +6,17 @@
 <title>Magical Mystery Mansion</title>
 <meta name="theme-color" content="#0d1110">
 <meta name="description" content="Česká textová detektivka z let 1982–1988, původní kód v prohlížeči.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="Magical Mystery Mansion">
+<meta property="og:title" content="Magical Mystery Mansion">
+<meta property="og:description" content="Česká textová detektivka z let 1982–1988. Strašidelný zámek, mrtvola, vrah a poklad, jen ve větách. Původní kód v prohlížeči.">
+<meta property="og:url" content="https://mmm.archetypal.cz/">
+<meta property="og:image" content="https://mmm.archetypal.cz/icon-512.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="ASCII-art zámeček s jedním rozsvíceným oknem na zeleném terminálu">
+<meta name="twitter:card" content="summary">
 <link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials"><!-- credentials: works behind login -->
 <link rel="icon" href="favicon-48.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -173,6 +184,8 @@
   #choose .intro .title { font-size: 1.6rem; color: var(--you); letter-spacing: .02em; margin-bottom: .6rem; }
   #choose .intro p { color: var(--fg); font-size: .95rem; line-height: 1.6; margin: 0 0 .6rem; }
   #choose .intro a { color: var(--hot); }
+  #choose .foot { color: var(--dim); font-size: .8rem; margin-top: 1.4rem; }
+  #choose .foot a { color: var(--dim); }
   #choose h1 { font-size: 1.3rem; color: var(--you); margin: 0 0 1rem; }
   #choose .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
   #choose button { display: flex; flex-direction: column; justify-content: flex-start; text-align: left; font: inherit; color: var(--fg); background: #121a17; border: 1px solid #2a3a33;
@@ -222,7 +235,7 @@
     <b>Magical Mystery Mansion</b>
     <button type="button" id="menu-btn" aria-expanded="false" aria-controls="hdr-more" aria-label="nabídka">☰</button>
     <div class="hdr-more" id="hdr-more">
-    <span class="credit">P. Lampa, B. Michal 1982–83 · MS-DOS S. Matýšek 1988 · dle Mystery Mansion (B. Wolpert) · <a href="esej.html" target="_blank" style="color:var(--hot)">jak se tehdy programovalo</a></span>
+    <span class="credit">P. Lampa, B. Michal 1982–83 · MS-DOS S. Matýšek 1988 · dle Mystery Mansion (B. Wolpert) · <a href="o-hre.html" target="_blank" style="color:var(--hot)">o hře</a></span>
     <span class="style lang" title="jazyk / verze hry">
       <button type="button" id="lang-cz" aria-pressed="true" title="nový český překlad (2026)">CZ</button>
       <button type="button" id="lang-puvodni" aria-pressed="false" title="původní česká verze 1982–1988">PŮVODNÍ CZ</button>
@@ -261,8 +274,7 @@
         sedmdesátých let na sálových počítačích, do češtiny ho v letech 1982–1985 převedli
         P. Lampa a B. Michal a v roce 1988 ho Stanislav Matýšek přenesl na PC pod MS-DOS.
         Tady běží ten původní kód, jen přeložený pro dnešní prohlížeč.</p>
-      <p><a href="esej.html">Dvě písmena do jednoho slova</a> - esej o tom, jak se celý
-        zámek vešel do 64 kilobajtů a jak se tehdy programovalo.</p>
+      <p><a href="o-hre.html">O hře</a>: autoři, původ, licence a jak se ozvat.</p>
     </div>
     <h1 id="choose-h">Jak chcete do zámečku?</h1>
     <div class="cards">
@@ -274,6 +286,10 @@
         dojdete), a panely na klikání: východy, co vidíte, kdo je s Vámi, Vaše výbava.</button>
     </div>
     <p>Hra je v obou případech tatáž, původní kód z let 1982–1988. Přepnout jde kdykoli v záhlaví.</p>
+    <p class="foot">Vydává <a href="https://archetypal.cz" target="_blank">Archetypal, z. s.</a> ·
+      <a href="o-hre.html" target="_blank">o hře a licence</a> ·
+      <a href="https://github.com/archetypal-cz/mmm" target="_blank">zdrojový kód</a> ·
+      <a href="mailto:predseda@archetypal.cz">predseda@archetypal.cz</a></p>
   </div>
 </div>
 <script type="module">

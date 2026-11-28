@@ -16,8 +16,8 @@ RUN cd wasm && ./build.sh web puvodni && ./build.sh web cz && ./en/build.sh web
 
 # flatten: page files at /, engines at /dist (game.js imports ../dist/*.js)
 RUN mkdir -p /site/dist \
- && cd wasm/web && cp index.html esej.html game.js state.js map.js layout.js data.js cp852.js \
-      sw.js manifest.webmanifest favicon-48.png icon-192.png icon-512.png icon-maskable-512.png apple-touch-icon.png og-esej.png /site/ \
+ && cd wasm/web && cp index.html o-hre.html game.js state.js map.js layout.js data.js cp852.js \
+      sw.js manifest.webmanifest favicon-48.png icon-192.png icon-512.png icon-maskable-512.png apple-touch-icon.png /site/ \
  && cd ../dist && cp mmm.js mmm.wasm mmm-cz.js mmm-cz.wasm mmm-en.js mmm-en.wasm /site/dist/
 
 FROM nginx:1.27-alpine

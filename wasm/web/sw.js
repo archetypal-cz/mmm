@@ -2,9 +2,9 @@
 // it plays offline too (saved games are in localStorage anyway).
 // Network first, cache as fallback: a new build shows up on the next visit,
 // and without a connection the last downloaded version plays.
-const CACHE = "mmm-v1";
+const CACHE = "mmm-v2";
 const FILES = [
-  "./", "index.html", "esej.html", "manifest.webmanifest", "favicon-48.png", "icon-192.png",
+  "./", "index.html", "o-hre.html", "manifest.webmanifest", "favicon-48.png", "icon-192.png",
   "game.js", "state.js", "map.js", "layout.js", "data.js", "cp852.js",
   "../dist/mmm.js", "../dist/mmm.wasm", "../dist/mmm-cz.js", "../dist/mmm-cz.wasm",
   "../dist/mmm-en.js", "../dist/mmm-en.wasm",

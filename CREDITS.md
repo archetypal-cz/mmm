@@ -32,7 +32,7 @@ do DOSu, fotky, vzpomínky, kde se hra hrála a šířila.
 
 | Kdo | Co |
 |---|---|
-| **Jaromír „Kerray“ Matýšek** | režie: co a jak hra na webu umí, pravidla nového překladu, esej, kontrola výsledku |
+| **Jaromír „Kerray“ Matýšek** | režie: co a jak hra na webu umí, pravidla nového překladu, kontrola výsledku |
 | **Claude Opus 5.5** (Anthropic) | provedení: nativní a WebAssembly build, opravy portu (OPRAVY.md), webové rozhraní, mapa, nový překlad podle zadání, rešerše zdrojů |
 | **spolek Archetypal** | vydavatel, provoz [mmm.archetypal.cz](https://mmm.archetypal.cz) |
 
@@ -95,7 +95,7 @@ autorů. Výslovné svolení zatím nemáme, proto:
 
 Co děláme:
 1. Hledáme autory a dědice (Wolpert; P. Lampa, B. Michal) a prosíme je o svolení.
-2. Uvádíme všechny autory a zdroje (tento soubor, web, esej).
+2. Uvádíme všechny autory a zdroje (tento soubor, stránka [o hře](https://mmm.archetypal.cz/o-hre.html)).
 3. Kdo k hře má práva a nesouhlasí, napíše na predseda@archetypal.cz a hru stáhneme.
 
 Licence toho, co vzniklo v roce 2026, je v `COPYING.md`.

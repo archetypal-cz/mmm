@@ -78,7 +78,7 @@ The game uses a custom Czech character encoding (Kamenický brothers / CP895-lik
 ## Publishing
 
 Public repo of the Archetypal nonprofit (archetypal-cz/mmm), live at https://mmm.archetypal.cz.
-Commit messages and docs in Czech are fine. Code is MIT, new translation + essay CC BY-SA 4.0,
+Commit messages and docs in Czech are fine. Code is MIT, new translation CC BY-SA 4.0,
 the game itself has no licence (see `COPYING.md`, `CREDITS.md`).
 
 ## Important Notes for Working with This Code

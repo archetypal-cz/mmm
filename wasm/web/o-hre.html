@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O hře · Magical Mystery Mansion</title>
+<meta name="description" content="Kdo napsal Magical Mystery Mansion, odkud hra pochází, pod jakou licencí ji vydáváme a jak se ozvat.">
+<meta name="theme-color" content="#0d1110">
+<link rel="icon" href="favicon-48.png" type="image/png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="Magical Mystery Mansion">
+<meta property="og:title" content="O hře · Magical Mystery Mansion">
+<meta property="og:description" content="Autoři, původ, licence a kontakt. Česká textová detektivka z let 1982–1988 v prohlížeči.">
+<meta property="og:url" content="https://mmm.archetypal.cz/o-hre.html">
+<meta property="og:image" content="https://mmm.archetypal.cz/icon-512.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="ASCII-art zámeček s jedním rozsvíceným oknem na zeleném terminálu">
+<meta name="twitter:card" content="summary">
+<style>
+  :root { --bg: #0d1110; --fg: #d6e8d8; --dim: #7fa287; --hot: #8fd3ff; --you: #f3e3a1; --box: #121a17; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+    font: 18px/1.7 Georgia, "Iowan Old Style", "Palatino Linotype", serif; }
+  main { max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  nav, footer { font: 14px/1.5 "Cascadia Mono", Consolas, monospace; color: var(--dim); }
+  h1 { font-size: 2.3rem; line-height: 1.15; margin: 2rem 0 .5rem; color: var(--you); }
+  .sub { color: var(--dim); font-style: italic; margin-bottom: 2.5rem; }
+  h2 { font-size: 1.35rem; margin: 2.6rem 0 .8rem; color: var(--hot); }
+  p, li { hyphens: auto; }
+  p { margin: 0 0 1.1rem; }
+  ul { padding-left: 1.2rem; margin: 0 0 1.1rem; }
+  li { margin-bottom: .45rem; }
+  b { color: var(--you); font-weight: normal; }
+  code { font-family: "Cascadia Mono", "JetBrains Mono", Consolas, monospace; font-size: .82em; color: var(--you); }
+  aside { background: var(--box); border: 1px solid #23322b; border-radius: .4rem;
+    padding: 1rem 1.2rem; margin: 1.8rem 0; font-size: .92em; }
+  a { color: var(--hot); }
+  footer { margin-top: 3.5rem; padding-top: 1.2rem; border-top: 1px solid #23322b; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html">← zpět do zámečku</a> · Magical Mystery Mansion · o hře</nav>
+
+<h1>O hře</h1>
+<p class="sub">kdo zámek postavil, kdo ho přestěhoval a pod jakými pravidly tu stojí</p>
+
+<p>Magical Mystery Mansion je textová detektivka. Ve strašidelném zámku leží mrtvola
+a Vy máte najít vraha, zbraň a poklad, jen pomocí vět, které napíšete. Každá hra je jiná
+záhada: místo činu, vrah i zbraň se na začátku vylosují. Na tomhle webu běží původní
+kód z let 1982–1988, přeložený pro dnešní prohlížeč.</p>
+
+<h2>Autoři</h2>
+<ul>
+<li><b>Bill Wolpert</b> napsal anglický originál <em>Mystery Mansion</em> (1978–1981)
+  ve Fortranu IV pro minipočítač HP 1000. Pracoval v Naval Undersea Warfare Engineering
+  Station v Keyportu ve státě Washington.</li>
+<li><b>P. Lampa</b> a <b>B. Michal</b> hru v letech 1982–1985 převedli do češtiny,
+  přepracovali a doplnili o nové reakce, mimo jiné o skloňování: díky nim hra rozumí
+  „VZÍT LOPATKU“ i „PODÍVAT SE NA KRTKA“.</li>
+<li><b>Stanislav Matýšek</b> v roce 1988 přenesl hru z HP 1000 na PC pod MS-DOS
+  a dal jí českou diakritiku.</li>
+</ul>
+
+<h2>Webové vydání 2026</h2>
+<ul>
+<li><b>Jaromír „Kerray“ Matýšek</b>, syn Stanislava Matýška: režie, tedy co a jak
+  hra na webu umí, pravidla nového překladu a kontrola výsledku.</li>
+<li><b>Claude Opus 5.5</b> (Anthropic): provedení, tedy převod do WebAssembly, opravy
+  chyb z roku 1988, mapa, webové rozhraní, nový překlad podle zadání a rešerše.</li>
+<li><b>Ken Cornetet</b> vydal jako public domain pomocné rutiny, na kterých stojí
+  anglická verze. Jako reference posloužil i přepis do C od <b>Jamese Garnetta</b>
+  a archiv <a href="https://ifarchive.org/">IF Archive</a>.</li>
+<li>Vydává spolek <a href="https://archetypal.cz"><b>Archetypal</b></a>, nekomerčně
+  a zdarma.</li>
+</ul>
+
+<p>Na webu jsou tři verze téže hry: <b>CZ</b> je nový český překlad hlášek z roku 2026
+(stejný engine, slovník i logika), <b>PŮVODNÍ CZ</b> je čeština z roku 1988, přesně jak
+se hrála pod DOSem, a <b>EN</b> je anglický originál.</p>
+
+<aside>Chystáme esej o tom, jak se celý zámek vešel do 64 kilobajtů a co to dělalo
+s hlavami lidí, kteří tehdy programovali. Až bude hotová, najdete odkaz tady.</aside>
+
+<h2>Licence a svolení</h2>
+<p>Výslovné svolení autorů zatím nemáme. P. Lampu, B. Michala a Billa Wolperta (nebo
+jejich dědice) hledáme, abychom je o něj mohli poprosit. Do té doby hru vydáváme
+nekomerčně a se všemi autory uvedenými výše. <b>Kdo k hře má práva a s vydáním
+nesouhlasí, napíše na <a href="mailto:predseda@archetypal.cz">predseda@archetypal.cz</a>
+a hru stáhneme.</b></p>
+<ul>
+<li>Hra samotná (původní anglický i český kód a texty): bez licence, patří autorům.</li>
+<li>Nový český překlad hlášek: <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.cs">CC BY-SA 4.0</a>.</li>
+<li>Kód webového vydání z roku 2026: <a href="https://github.com/archetypal-cz/mmm/blob/main/LICENSE">MIT</a>.</li>
+</ul>
+<p>Podrobnosti jsou v souborech <a href="https://github.com/archetypal-cz/mmm/blob/main/CREDITS.md">CREDITS.md</a>
+a <a href="https://github.com/archetypal-cz/mmm/blob/main/COPYING.md">COPYING.md</a>.</p>
+
+<h2>Zdrojový kód</h2>
+<p>Všechno je veřejně na <a href="https://github.com/archetypal-cz/mmm">github.com/archetypal-cz/mmm</a>:
+původní zdrojáky z roku 1988, anglický originál, postup převodu do prohlížeče a
+<a href="https://github.com/archetypal-cz/mmm/blob/main/OPRAVY.md">deník oprav</a>
+chyb, které v kódu přečkaly skoro čtyřicet let. Hru si můžete pustit i u sebe,
+stačí Docker.</p>
+
+<h2>Pamatujete si to?</h2>
+<p>Hráli jste MMM na HP 1000 nebo pod DOSem? Víte, kde stál počítač, na kterém hra
+vznikla, nebo znáte P. Lampu či B. Michala? Rádi doplníme vzpomínky, fotky i opravy.
+Napište na <a href="mailto:predseda@archetypal.cz">predseda@archetypal.cz</a> nebo
+založte <a href="https://github.com/archetypal-cz/mmm/issues">issue</a>.</p>
+
+<footer>Vydává <a href="https://archetypal.cz">Archetypal, z. s.</a>, 2026 ·
+<a href="mailto:predseda@archetypal.cz">predseda@archetypal.cz</a> ·
+<a href="https://github.com/archetypal-cz/mmm">zdrojový kód</a></footer>
+</main>
+</body>
+</html>
