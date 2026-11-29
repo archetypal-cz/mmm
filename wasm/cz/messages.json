@@ -261,7 +261,7 @@
   "label": "500",
   "cz": " zaprášenou kouli  {$}",
   "en": " A DUSTY GLOBE    {$}",
-  "new": " zaprášenou kouli  {$}"
+  "new": " zaprášený glóbus  {$}"
  },
  {
   "key": "MMM:510",
@@ -493,7 +493,7 @@
   "label": "100",
   "cz": "\n Nazdar {10A2}\n Vítám Vás v tajemném zámku. Záhada č.{I4}. Revize {I3} - 8826 P.L.+B.M.+S.M. \n\n",
   "en": "\nHI {10A2}\n\n WELCOME TO MYSTERY MANSON.   MYSTERY{I4}.    REVISION{I3} - 23 JUL 81.\n A COMPUTERIZED FANTASY, COMPLIMENTS OF BILL WOLPERT-NUWES KEYPORT,WA.\n\n THE ELEMENTS OF MYSTERY MANSION ARE BASED ON THE FACTS, FICTIONS AND\n FANTASIES OF THE PAST, PRESENT AND FUTURE. THE SCENARIO WAS DESIGNED\n TO CHALLENGE THE DARING AND YET, ENTERTAIN THE CURIOUS. ESCAPE FOR A\n FEW MOMENTS AND EXPERIENCE FRUSTRATION AND TRIUMPH, HOPE AND DESPAIR,\n POWER, LUST AND GREED. USING WHAT YOU KNOW, WHAT YOU CAN FIND OUT AND\n WHAT WORKS; TELL THE COMPUTER WHAT YOU WANT OR THINK YOU SHOULD DO.\n\n YOU ARE IN FRONT OF A HEAVY IRON GATE WHICH IS APPARENTLY THE ONLY\n WAY THROUGH A HIGH BRICK WALL PROTECTING AN OLD MANSION, JUST VISIBLE\n THROUGH THE GATE. A ROAD LEADS TO THE EAST AND  WEST ALONG THE WALL.\n IT IS DAWN AND A THIN LOW FOG IS JUST CLEARING FROM THE COOL AREAS.\n BEHIND YOU TO THE SOUTH ON THE OTHER SIDE OF THE ROAD IS A HIGHWAY\n GOING SOUTH AS FAR AS YOU CAN SEE. YOU CAN JUST SEE THE TAXI THAT\n DROPPED YOU OFF, DRIVING OUT OF SIGHT.",
-  "new": "\n Nazdar, {10A2}\n Vítejte v tajemném zámku. Záhada č.{I4}, revize {I3} - 8826\n P.L.+B.M.+S.M. Počítačová fantazie, kterou vám věnuje Bill Wolpert.\n\n"
+  "new": "\n Nazdar, {10A2}\n Vítejte v tajemném sídle. Záhada č.{I4}, revize {I3} - 8826\n P.L.+B.M.+S.M. Počítačová fantazie, kterou vám věnuje Bill Wolpert.\n\n"
  },
  {
   "key": "MMSA:101",
@@ -501,7 +501,7 @@
   "label": "101",
   "cz": "      Vše je fantazie počítače, založená na faktech, pověstech a výmyslech\n z minulosti, přítomnosti a o budoucnosti. Scénář byl vymyšlen tak, aby Vás\n stále udržoval v napětí. Uniknete na pár chvil z okolního světa a zažijete\n zklamání i triumf, naději i zoufalství, sílu i slabost, lakotu i chamtivost.\n      Využívejte toho co vidíte, slyšíte a cítíte; mně pouze říkejte, co\n chcete dělat, nebo co si myslíte, že máte dělat. Snažte se objevit co nejvíce\n skutečností a faktů, každý Váš krok je sledován a bodován.\n      Vašim cílem je získat maximální počet možných bodů.\n\n     Jste před těžkou železnou branou,  která je zřejmě jedi-\n nou cestou vedoucí za vysokou cihlovou zeď, obklopující sta-\n rý zámek, jenž je vidět branou. Rozednívá se a nad travnatý-\n mi plochami v okolí zámku stojí nízká řídká mlha.  Na jih od\n Vás začíná silnice vedoucí jižně až k obzoru.  V dáli vidíte\n drožku, která Vás sem přivezla, a nyní odjíždí zpět.",
   "en": "",
-  "new": "      Tajemný zámek stojí na faktech, smyšlenkách a fantaziích\n minulosti, přítomnosti i budoucnosti. Scénář má prověřit odvážné\n a pobavit zvědavé. Utečte na chvíli od všedního světa a zažijte\n zklamání i triumf, naději i zoufalství, moc, chtíč a chamtivost.\n      Využijte, co víte, co dokážete zjistit a co funguje. Mně jen\n říkejte, co chcete udělat nebo co je podle vás třeba udělat. Snažte se\n odhalit co nejvíc skutečností; každý váš krok je sledován a bodován.\n      Vaším cílem je získat co nejvíc bodů.\n\n      Stojíte před těžkou železnou branou. Je to zřejmě jediná cesta\n skrz vysokou cihlovou zeď, za kterou se skrývá starý zámek; branou ho\n jen tak tak zahlédnete. Podél zdi vede cesta VÝCHODNĚ a ZÁPADNĚ.\n Svítá a z chladných míst se právě zvedá řídká přízemní mlha. Za vámi,\n JIŽNĚ za cestou, začíná silnice, která míří k jihu, kam až oko\n dohlédne. V dálce ještě vidíte drožku, která vás sem přivezla, jak\n mizí z dohledu."
+  "new": "      Tajemné sídlo stojí na faktech, smyšlenkách a fantaziích\n minulosti, přítomnosti i budoucnosti. Scénář má prověřit odvážné\n a pobavit zvědavé. Utečte na chvíli od všedního světa a zažijte\n zklamání i triumf, naději i zoufalství, moc, chtíč a chamtivost.\n      Využijte, co víte, co dokážete zjistit a co funguje. Mně jen\n říkejte, co chcete udělat nebo co je podle vás třeba udělat. Snažte se\n odhalit co nejvíc skutečností; každý váš krok je sledován a bodován.\n      Vaším cílem je získat co nejvíc bodů.\n\n      Stojíte před těžkou železnou branou. Je to zřejmě jediná cesta\n skrz vysokou cihlovou zeď, za kterou se skrývá staré sídlo; branou ho\n jen tak tak zahlédnete. Podél zdi vede cesta VÝCHODNĚ a ZÁPADNĚ.\n Svítá a z chladných míst se právě zvedá řídká přízemní mlha. Za vámi,\n JIŽNĚ za cestou, začíná silnice, která míří k jihu, kam až oko\n dohlédne. V dálce ještě vidíte drožku, která vás sem přivezla, jak\n mizí z dohledu."
  },
  {
   "key": "MMSA:99990",
@@ -677,7 +677,7 @@
   "label": "275",
   "cz": "\n Než jste mohl něco učinit, {4A2} se změnil na VLKODLAKA.\n Vidíte, jak mu rostou vlasy, tesáky a drápy.",
   "en": "\n IN A MATTER OF SECONDS AND BEFORE YOU CAN DO ANYTHING, THE {4A2}\n GROWS HAIR, FANGS AND CLAWS GROTESQUELY AND TRANSFORMS INTO A WEREWOLF.",
-  "new": "\n Během pár vteřin, dřív než stačíte cokoli udělat, se {4A2}\n zrůdně mění: roste mu srst, tesáky a drápy. Je z něj VLKODLAK."
+  "new": "\n Během pár vteřin, dřív než stačíte cokoli udělat, se {4A2}\n zrůdně mění ve VLKODLAKA: obrůstá srstí, rostou tesáky i drápy."
  },
  {
   "key": "MMSB:293",
@@ -725,7 +725,7 @@
   "label": "1041",
   "cz": "\n Lesní nymfa přiběhla a přinesla {$}",
   "en": "\n A WOOD NYMPH RAN BY CARRYING{$}",
-  "new": "\n Kolem proběhla lesní nymfa a nesla {$}"
+  "new": "\n Kolem proběhla lesní nymfa a nesla{$}"
  },
  {
   "key": "MMSC:1082",
@@ -773,7 +773,7 @@
   "label": "1099",
   "cz": "\n Právě jste minul patník, na kterém je napsáno:\n Velké město:  {I3}\n Tajemný zámek:{I3}",
   "en": "\n YOU PASSED A MILEAGE SIGN THAT READ: BIG CITY{I3}   MYSTERY MANSION{I3}",
-  "new": "\n Právě míjíte patník s nápisem:\n Velké město:  {I3}\n Tajemný zámek:{I3}"
+  "new": "\n Právě míjíte patník s nápisem:\n Velké město:  {I3}\n Tajemné sídlo:{I3}"
  },
  {
   "key": "MMSC:1200",
@@ -933,7 +933,7 @@
   "label": "176",
   "cz": "\n Nemohl jste déle udržet dech a utonul jste.\n Měl jste se vrátit dokud byl čas.",
   "en": "\n YOU COULD NOT HOLD YOUR BREATH ANY LONGER AND DROWNED.\nYOU SHOULD HAVE GONE BACK WHILE YOU COULD.",
-  "new": "\n Déle už dech nezadržíte a voda vás pohltí.\n Vrátit se bylo třeba, dokud byl čas."
+  "new": "\n Déle už dech nezadržíte a voda vás pohltí.\n Bylo třeba se vrátit, dokud to šlo."
  },
  {
   "key": "MMSD:180",
@@ -949,7 +949,7 @@
   "label": "185",
   "cz": "\n Slyšíte exploze a hluboké dunění, jako by se některé z chodeb\n pod zámkem a zahradou propadly. Jste těžce otřesen a všude\n kolem Vás je zkáza. Cítíte kouř.",
   "en": "\n YOU HEAR AN EXPLOSION AND A LOW RUMBLING AS IF SOME OF THE PASSAGES UNDER\n THE MANSION AND GROUNDS HAVE CAVED-IN. YOU ARE BADLY SHAKEN AND THERE IS\n DISTRUCTION ALL AROUND YOU. YOU CAN SMELL SMOKE.",
-  "new": "\n Slyšíte výbuch a hluboké dunění, jako by se zřítily některé\n chodby pod zámkem a zahradou. Otřáslo to vámi a všude kolem\n je spoušť. Cítíte kouř."
+  "new": "\n Slyšíte výbuch a hluboké dunění, jako by se zřítily některé\n chodby pod sídlem a zahradou. Otřáslo to vámi a všude kolem\n je spoušť. Cítíte kouř."
  },
  {
   "key": "MMSD:188",
@@ -957,7 +957,7 @@
   "label": "188",
   "cz": "\n Byl jste udušen kouřem a Vaše tělo je pomalu konzumováno plameny,\n celý tajemný zámek mizí v kouři.",
   "en": "",
-  "new": "\n Kouř vás udusil a plameny pomalu stravují vaše tělo.\n Celý tajemný zámek mizí v dýmu."
+  "new": "\n Kouř vás udusil a plameny pomalu stravují vaše tělo.\n Celé tajemné sídlo mizí v dýmu."
  },
  {
   "key": "MMSD:1017",
@@ -989,7 +989,7 @@
   "label": "191",
   "cz": "\n Překonal jste všechny nástrahy osudu a dokázal jste\n nemožné, přežil jste zkázu Tajemného zámku, který se před\n Vámi nyní mění v popel.",
   "en": "\n YOU HAVE BEATEN THE ODDS AND HAVE DONE THE IMPOSSIBLE. YOU HAVE SURVIVED\n MYSTERY MANSION AND YOU CAN NOW SEE IT GOING UP IN SMOKE BEFORE YOU.",
-  "new": "\n Proti všem předpokladům se stalo nemožné: tajemný zámek vás\n nepřemohl. Teď se díváte, jak se před vámi mění v dým a popel."
+  "new": "\n Proti všem předpokladům se stalo nemožné: tajemné sídlo vás\n nepřemohlo. Teď se díváte, jak se před vámi mění v dým a popel."
  },
  {
   "key": "MMSD:1191",
@@ -1405,7 +1405,7 @@
   "label": "1145",
   "cz": "\n Gratuluji! Vyřešil jste záhadu. Máte {4A2}, což je\n smrtící zbraň, na místě činu je s Vámi {4A2}- vrah",
   "en": "\n CONGRATULATIONS! YOU SOLVED THE MYSTERY BY HAVING THE {4A2}\n WHICH IS THE MURDER WEAPON, AT THE SCENE OF THE CRIME WITH THE {4A2}\n WHO IS THE MURDERER",
-  "new": "\n Gratuluji! Záhada je vyřešena: máte {4A2}, tedy\n vražednou zbraň, a na místě činu je s vámi {4A2} - vrah."
+  "new": "\n Gratuluji! Záhada je vyřešena: vražednou zbraní, kterou máte,\n je {4A2} a na místě činu je s vámi {4A2} - vrah."
  },
  {
   "key": "MMSD:1150",
@@ -1789,7 +1789,7 @@
   "label": "317",
   "cz": "Podél všech stěn jsou řady po-\n lic se starými knihami. Můžete projít {A8}\n otevřenými dveřmi, skrz něž lze vidět část kaple,\n a {A8} nebo {A8} jedněmi ze dvou malých dveří.",
   "en": "",
-  "new": " Kolem\n stěn se táhnou řady regálů se starými knihami, za kterými by se\n dal leckdo schovat. Ven se dostanete {A8} otevřeným obloukem,\n kterým je vidět kus kaple, nebo {A8} či {A8} jedněmi\n ze dvou stejných dveří na koncích knihovny."
+  "new": " Kolem\n stěn se táhnou řady regálů se starými knihami, za kterými by se\n mohl leckdo schovat. Ven se dostanete {A8} otevřeným obloukem,\n kterým je vidět kus kaple, nebo {A8} či {A8} jedněmi\n ze dvou stejných dveří na koncích knihovny."
  },
  {
   "key": "MMSE:118",
@@ -1813,7 +1813,7 @@
   "label": "120",
   "cz": "\n Pokoj je typicky pánský. Na zdích je několik velkých\n zvířecích hlav společně s dalšími trofejemi.  Můžete\n jít {A8} na malý záchod, nebo vyjít {A8} do\n haly, nebo po požárním žebříku {A8}",
   "en": "\n THE ROOM IS VERY MASCULINE. THERE ARE SEVERAL LARGE ANIMAL HEADS\n MOUNTED ON THE WALLS AS WELL AS OTHER THINGS. YOU CAN GO {4A2}\n INTO A SMALL CLOSET, OR YOU CAN EXIT EITHER BY GOING {4A2}\n TO THE HALLWAY OR OUTSIDE ON THE FIRE ESCAPE BY GOING {4A2}",
-  "new": "\n Pokoj je ryze pánský. Na stěnách visí několik velkých zvířecích\n hlav a další trofeje. Můžete jít {A8} do malého záchodu,\n {A8} do haly, nebo {A8} na požární žebřík."
+  "new": "\n Pokoj je ryze pánský. Na stěnách visí několik velkých zvířecích\n hlav a další trofeje. Můžete jít {A8} na malý záchod,\n {A8} do haly, nebo {A8} na požární žebřík."
  },
  {
   "key": "MMSE:121",
@@ -2029,7 +2029,7 @@
   "label": "152",
   "cz": "\n Povaluje se tu značné množství kostí. Některé z nich jsou\n zřejmě lidské. Na zdi vidíte krví napsanou zprávu. Čtete:\n\n           Vražednou zbraní je {A8}!",
   "en": "\n THE ROOM WAS CARVED OUT OF SOLID ROCK A LONG LONG TIME AGO.",
-  "new": "\n Všude se tu válí spousta kostí a některé vypadají lidsky. Na zdi\n je krví napsaný vzkaz:\n\n           Vražednou zbraní je {A8}"
+  "new": "\n Všude se tu válí spousta kostí a některé vypadají jako lidské.\n Na zdi je krví napsaný vzkaz:\n\n           Vražednou zbraní je {A8}"
  },
  {
   "key": "MMSE:153",
@@ -2549,7 +2549,7 @@
   "label": "2081",
   "cz": "\n Viděl jste, jak {4A2}  vzal{A1} {$}",
   "en": "\n YOU JUST SAW {4A2}\n PICK UP{$}",
-  "new": "\n Vidíte, jak {4A2} vzal{A1} {$}"
+  "new": "\n Vidíte, jak {4A2} vzal{A1}{$}"
  },
  {
   "key": "MMSF:3115",
@@ -2557,7 +2557,7 @@
   "label": "3115",
   "cz": "\n Viděl jste, jak {4A2} odložil{A1} {$}",
   "en": "\n YOU JUST SAW {4A2}\n PUT DOWN{$}",
-  "new": "\n Vidíte, jak {4A2} odložil{A1} {$}"
+  "new": "\n Vidíte, jak {4A2} odložil{A1}{$}"
  },
  {
   "key": "MMSF:5030",
@@ -2773,7 +2773,7 @@
   "label": "2041",
   "cz": "\n Soška zlatého býka a zlaté tyčky byly vratce poskládány a spadly.",
   "en": "\n THE GOLD BULL FIGURINE AND BARS WERE DELICATELY BALANCED AND FELL.",
-  "new": "\n Zlatá soška býka a zlaté pruty stály v křehké rovnováze. Teď spadly."
+  "new": "\n Zlatá figurína býka a zlaté cihly stály v křehké rovnováze.\n Teď spadly."
  },
  {
   "key": "MMSG:2042",
@@ -3421,7 +3421,7 @@
   "label": "5761",
   "cz": " V případě, že jste to neuhodl, vrah je {4A2}",
   "en": " IN CASE YOU HAVEN'T GUESSED, THE MURDERER IS THE {4A2}",
-  "new": " Kdyby vám to ještě nedošlo, vrah je {4A2}"
+  "new": " Kdyby vám to ještě nedošlo, vrahem je {4A2}"
  },
  {
   "key": "MMSG:5762",
@@ -3765,7 +3765,7 @@
   "label": "8031",
   "cz": "\n {4A2} nevidím. Vy snad ano?",
   "en": "\n I DON'T SEE THE {4A2}",
-  "new": "\n {4A2} tu nevidím. Vy snad ano?"
+  "new": "\n Nic takového tu nevidím: {4A2}"
  },
  {
   "key": "MMSG:8035",
@@ -4197,7 +4197,7 @@
   "label": "1065",
   "cz": "\n PROGRAM ERROR AT LINE{I6}",
   "en": "\n PROGRAM ERROR AT LINE{I6}",
-  "new": "\n Chyba programu na řádku{I6}"
+  "new": "\n Chyba programu na řádku {I6}"
  },
  {
   "key": "MMSI:1095",
@@ -4253,7 +4253,7 @@
   "label": "2030",
   "cz": "\n {4A2} zde není.",
   "en": "\n I DON'T SEE THE {4A2}",
-  "new": "\n {4A2} tu nevidím."
+  "new": "\n {4A2} tu není."
  },
  {
   "key": "MMSI:2035",
@@ -4285,7 +4285,7 @@
   "label": "2037",
   "cz": "\n Musíte si uvědomit, že papyrusový svitek je tak jemný, že i pouhé\n fouknutí jej zcela zničí.",
   "en": "\n YOU MUST REALIZE BY NOW THAT THE DELICATE PAPYRUS WILL CRUMBLE WHEN\n YOU SO MUCH AS EVEN BLOW ON IT.",
-  "new": "\n To už vám musí být jasné, že jemný papyrusový svitek se rozpadne,\n i když na něj jen fouknete."
+  "new": "\n To už vám musí být jasné, že jemný papyrový svitek se rozpadne,\n i když na něj jen fouknete."
  },
  {
   "key": "MMSI:2080",
@@ -4533,7 +4533,7 @@
   "label": "7030",
   "cz": " Než se dostanete dále, bylo by asi rozumné vrátit se k hlavní bráně a\n vzít si lucernu.",
   "en": " IT WOULD PROBABLY BE WISE TO GO BACK TO THE MAIN GATE AND\n GET THE LANTERN BEFORE YOU GO MUCH FARTHER.",
-  "new": " Bylo by asi moudré vrátit se k hlavní bráně pro lucernu, než\n zajdete mnohem dál."
+  "new": " Bylo by asi moudré vrátit se k hlavní bráně pro lucernu,\n než zajdete příliš daleko."
  },
  {
   "key": "MMSI:7080",
@@ -4597,7 +4597,7 @@
   "label": "8020",
   "cz": "\n už je",
   "en": "\n IT ALREADY IS",
-  "new": "\n Už je."
+  "new": "\n Už to tak je."
  },
  {
   "key": "MMSI:8030",
@@ -4821,7 +4821,7 @@
   "label": "15500",
   "cz": "\n {4A2} si vzal pokladnu a poté Vám řekl, že vraždu spáchal {4A2}\n {A2} {8A2}, a že vražedným nástrojem je{4A2}",
   "en": "\n AFTER A SLIGHT PAUSE BUT TAKING YOUR TREASURE, THE {4A2}\n TELLS YOU THAT THE SCENE OF THE MURDER IS THE {8A2}\n AND THAT THE MURDER WAS COMMITTED BY THE {4A2}\n WITH THE {4A2}",
-  "new": "\n {4A2} po krátkém zaváhání bere vaši pokladnu a prozrazuje vám,\n že vrahem je {4A2}, vražda se stala {A2} {8A2}\n a vražednou zbraní je {4A2}."
+  "new": "\n {4A2} po krátkém zaváhání bere vaši pokladnu a prozrazuje vám,\n že vrahem je {4A2}\n Vražda se stala {A2} {8A2}\n a vražednou zbraní je {4A2}"
  },
  {
   "key": "MMSI:15510",
@@ -5309,7 +5309,7 @@
   "label": "24020",
   "cz": "\n Slyšíte, jak venku fouká vítr {4A2}",
   "en": "\n YOU CAN HEAR THE WIND BLOWING OUTSIDE THE WINDOW TO THE {4A2}",
-  "new": "\n Slyšíte, jak za oknem {4A2} od vás fouká vítr."
+  "new": "\n Slyšíte, jak venku fouká vítr za oknem směrem {4A2}"
  },
  {
   "key": "MMSI:24021",
@@ -5501,7 +5501,7 @@
   "label": "24162",
   "cz": " Slyšíte, jak pán a sluha si říkají něco jako:\n \"stalo se to {A2} {8A2}\"",
   "en": " YOU CAN HEAR THE MASTER AND THE BUTLER SAYING SOMETHING ABOUT THE\n SCENE OF THE MURDER BEING THE {8A2}",
-  "new": " Slyšíte, jak si pán se sluhou říkají něco jako:\n \"stalo se to {A2} {8A2}\""
+  "new": " Slyšíte, jak si pán se sluhou říkají cosi o tom, že k vraždě\n došlo {A2} {8A2}"
  },
  {
   "key": "MMSI:24164",
@@ -5765,7 +5765,7 @@
   "label": "1065",
   "cz": "\n PROGRAM ERROR AT LINE{I6}",
   "en": "\n PROGRAM ERROR AT LINE{I6}",
-  "new": "\n Chyba programu na řádku{I6}"
+  "new": "\n Chyba programu na řádku {I6}"
  },
  {
   "key": "MMSK:1095",
@@ -6005,7 +6005,7 @@
   "label": "8020",
   "cz": "\n Už je.",
   "en": "\n IT ALREADY IS",
-  "new": "\n To už je."
+  "new": "\n Už to tak je."
  },
  {
   "key": "MMSK:8030",

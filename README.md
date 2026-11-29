@@ -7,7 +7,7 @@ Původní kód ve Fortranu, přeložený do WebAssembly.
 
 > *English summary below.*
 
-Jsi v zámečku, kde se stala vražda. Prozkoumáváš pokoje, sbíráš předměty, luštíš hádanky,
+Jsi ve starém sídle, kde se stala vražda. Prozkoumáváš pokoje, sbíráš předměty, luštíš hádanky,
 hledáš vraha, zbraň a poklad. To vše příkazy jako `JÍT SEVERNĚ`, `VZÍT LOPATKU` nebo
 `PODÍVAT SE NA KRTKA`. Každá hra je jiná záhada: na začátku se náhodně vybere místo činu,
 vrah i zbraň.

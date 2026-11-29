@@ -10,12 +10,12 @@
 <meta property="og:locale" content="cs_CZ">
 <meta property="og:site_name" content="Magical Mystery Mansion">
 <meta property="og:title" content="Magical Mystery Mansion">
-<meta property="og:description" content="Česká textová detektivka z let 1982–1988. Strašidelný zámek, mrtvola, vrah a poklad, jen ve větách. Původní kód v prohlížeči.">
+<meta property="og:description" content="Česká textová detektivka z let 1982–1988. Strašidelné sídlo, mrtvola, vrah a poklad, jen ve větách. Původní kód v prohlížeči.">
 <meta property="og:url" content="https://mmm.archetypal.cz/">
 <meta property="og:image" content="https://mmm.archetypal.cz/icon-512.png">
 <meta property="og:image:width" content="512">
 <meta property="og:image:height" content="512">
-<meta property="og:image:alt" content="ASCII-art zámeček s jedním rozsvíceným oknem na zeleném terminálu">
+<meta property="og:image:alt" content="ASCII-art sídlo s jedním rozsvíceným oknem na zeleném terminálu">
 <meta name="twitter:card" content="summary">
 <link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials"><!-- credentials: works behind login -->
 <link rel="icon" href="favicon-48.png" type="image/png">
@@ -269,21 +269,21 @@
     <div class="intro">
       <div class="title">Magical Mystery Mansion</div>
       <p>Textová detektivka z doby, kdy se na počítač psalo a on odpovídal jen slovy.
-        Žádná grafika: strašidelný zámek, mrtvola, vrah i poklad jsou jen ve větách, které
+        Žádná grafika: strašidelné sídlo, mrtvola, vrah i poklad jsou jen ve větách, které
         čtete, a v příkazech, které napíšete. Anglický originál Billa Wolperta běžel koncem
         sedmdesátých let na sálových počítačích, do češtiny ho v letech 1982–1985 převedli
         P. Lampa a B. Michal a v roce 1988 ho Stanislav Matýšek přenesl na PC pod MS-DOS.
         Tady běží ten původní kód, jen přeložený pro dnešní prohlížeč.</p>
       <p><a href="o-hre.html">O hře</a>: autoři, původ, licence a jak se ozvat.</p>
     </div>
-    <h1 id="choose-h">Jak chcete do zámečku?</h1>
+    <h1 id="choose-h">Jak chcete do sídla?</h1>
     <div class="cards">
       <button type="button" class="c" data-style="classic"><b>Klasika</b>
         Jen terminál, kurzor a vy, jako v roce 1988. Příkazy se píšou a hra
         neprozradí, kterým slovům rozumí. Hledání společné řeči je součást zážitku.</button>
       <button type="button" data-style="modern"><b>Moderní</b>
         Text a vedle něj mapa míst, kterými jste prošli (kliknutím na místnost tam
-        dojdete), a panely na klikání: východy, co vidíte, kdo je s Vámi, Vaše výbava.</button>
+        dojdete), a panely na klikání: východy, co vidíte, kdo je s Vámi, co nesete.</button>
     </div>
     <p>Hra je v obou případech tatáž, původní kód z let 1982–1988. Přepnout jde kdykoli v záhlaví.</p>
     <p class="foot">Vydává <a href="https://archetypal.cz" target="_blank">Archetypal, z. s.</a> ·
@@ -564,7 +564,7 @@ function render() {
     group("Vidíte", [...s.here, ...s.fixed.map((f) => ({ ...f, fixed: true }))], "here", "nic zvláštního");
     group("Je zde s Vámi", s.people, "person", "nikdo");
   }
-  group("Výbava", s.inventory, "inv", "prázdno");
+  group("Nesete", s.inventory, "inv", "nic");
 
   side.append(el("h2", { textContent: "Akce" }),
     el("div", { className: "chips" }, ...QUICK.map((q) => chip(q.toLowerCase(), () => send(q), "verb"))));

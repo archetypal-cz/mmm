@@ -39,7 +39,7 @@ MRTVOLA, PANÍ, SLUHA, KRTEK, VAMPÍR, LESNÍK, SADAŘ, SLUŽKA, KUCHAŘ, VLKODL
 27. POCHODEŇ
 28. MAPA (seznam: cestovní mapu)
 29. KLÍN (seznam: dřevěný klín)
-30. GLÓBUS (seznam: zaprášenou kouli)
+30. GLÓBUS (seznam: zaprášený glóbus)
 31. ZÁPALKY (seznam: kuchyňské zápalky)
 32. LOPATKA (seznam: rezavou lopatku)
 33. OLEJNIČK (seznam: malou olejničku)
