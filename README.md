@@ -1,6 +1,6 @@
 # Magical Mystery Mansion
 
-Česká textová detektivka z let 1982-1988, která po skoro čtyřiceti letech běží v prohlížeči.
+Textová detektivka Billa Wolperta (1978-1981) a její česká verze z let 1982-1988, které po skoro čtyřiceti letech běží v prohlížeči, česky i anglicky.
 Původní kód ve Fortranu, přeložený do WebAssembly.
 
 **Hraj na [mmm.archetypal.cz](https://mmm.archetypal.cz)** · [o hře](https://mmm.archetypal.cz/o-hre.html)

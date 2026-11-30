@@ -1,7 +1,7 @@
 {
   "name": "Magical Mystery Mansion",
   "short_name": "Zámeček",
-  "description": "Česká textová detektivka z let 1982–1988 (podle Mystery Mansion Billa Wolperta), původní kód přeložený do WebAssembly.",
+  "description": "Textová detektivka Billa Wolperta (1978–1981) a její česká verze z let 1982–1988, česky i anglicky, původní kód přeložený do WebAssembly.",
   "lang": "cs",
   "start_url": "./",
   "scope": "./",
